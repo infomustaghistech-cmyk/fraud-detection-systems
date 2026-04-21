@@ -1,0 +1,8 @@
+{
+  "name": "DevTask Hub",
+  "description": "A high-performance marketplace connecting expert developers with urgent system and extension tasks.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
